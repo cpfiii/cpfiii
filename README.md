@@ -1,16 +1,37 @@
-## Hi there 👋
+[![Carl P. Frisk III • Pleasant Holdings LLC • Tradesman, maker and writer in Point Pleasant, West Virginia](workshop.jpg)](https://friskdigitalworks.com/pleasant-holdings/)
 
-<!--
-**cpfiii/cpfiii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Come on in. I’m Carl.
 
-Here are some ideas to get you started:
+Some of the best things I know, somebody took the time to show me. This is where I return the favor.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’ve spent about 30 years in the trades. I still work in the field. I also write books and build tools for the part of the job that follows you home.
+
+If you’ve ever sat down after supper to figure out what you forgot to put in a bid, you know exactly what I mean.
+
+**[Try Before You Bid](https://friskdigitalworks.com/before-you-bid.html)** · Walk through a job, catch what you missed and put a proposal together.
+
+### [Pleasant Holdings LLC](https://friskdigitalworks.com/pleasant-holdings/)
+
+Here’s what we’re working on in Point Pleasant, West Virginia.
+
+**[Southern Changes](https://southernchangespainting.com/)**  
+Cabinet refinishing, painting and remodeling. [See what we look for in a kitchen.](https://southernchangespainting.com/cabinet-estimate)
+
+**[Frisk Digital](https://friskdigitalworks.com/)**  
+Websites and practical AI for small businesses. [See how we check a website](https://friskdigitalworks.com/contractor-website-repair/) or [meet Dani](https://dani.friskdigitalworks.com/).
+
+**[The Tradesmen Series](https://friskdigitalworks.com/tradesmen/)**  
+Five books on finding work, closing it, running the job and learning from the ones that went sideways.
+
+**[Holler Graffix](https://hollergraffix.com/)**  
+If you’ve ever had a connecting rod come out the side of a block, you’ve already got a story for [BUSTED!](https://hollergraffix.com/busted/)
+
+**[Legends Beyond the Holler](https://legendsbeyondtheholler.com/)**  
+A little local folklore from Mothman’s hometown. Take a look through the artwork.
+
+---
+
+If something here saves you a trip back to the job or gets you home in time for supper, pass it along to the next guy.
+
+*I’m still under construction, too.*  
+**Carl P. Frisk III**
