@@ -1,8 +1,20 @@
 [![Carl P. Frisk III • Pleasant Holdings LLC • Tradesman, maker and writer in Point Pleasant, West Virginia](workshop.jpg)](https://friskdigitalworks.com/pleasant-holdings/)
 
-## Come on in. I’m Carl.
+## Under Construction.
+
+*The tools and the guy building them.*
+
+**Here to help.** I’m Carl.
 
 Some of the best things I know, somebody took the time to show me. This is where I return the favor.
+
+### [Hey Coach · Open the free field edition →](https://hey-coach-sandy.vercel.app/)
+
+Ever had a customer say, “You’re too expensive”? What’d you say next?
+
+I took lessons from my five Tradesmen books and put them to work in **21 situations** you’ll run into on the job. Pick one or type a question. You’ll get a next move, a short checklist and words you can use. There’s a price calculator in there, too.
+
+No sign-in. No charge. Your question stays on your device.
 
 > **[Before You Install · Open the free checker →](https://cpfiii.github.io/before-you-install/)**  
 > I try new tools on the same computer I use to bid jobs. I like to know what might run before I hit install.
