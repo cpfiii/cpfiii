@@ -4,6 +4,13 @@
 
 Some of the best things I know, somebody took the time to show me. This is where I return the favor.
 
+> **[Before You Install · Open the free checker →](https://cpfiii.github.io/before-you-install/)**  
+> I try new tools on the same computer I use to bid jobs. I like to know what might run before I hit install.
+>
+> Paste a public GitHub link or check a ZIP on your device. Get plain-English warnings about setup scripts and permissions. No sign-in required.
+>
+> [Download the offline version](https://github.com/cpfiii/before-you-install/archive/refs/tags/v1.1.0.zip) · [See the code](https://github.com/cpfiii/before-you-install)
+
 I’ve spent about 30 years in the trades. I still work in the field. I also write books and build tools for the part of the job that follows you home.
 
 If you’ve ever sat down after supper to figure out what you forgot to put in a bid, you know exactly what I mean.
