@@ -19,7 +19,7 @@ No sign-in. No charge. Your question stays on your device.
 > **[Before You Install · Open the free checker →](https://cpfiii.github.io/before-you-install/)**  
 > I try new tools on the same computer I use to bid jobs. I like to know what might run before I hit install.
 >
-> Paste a public GitHub link or check a ZIP on your device. Get plain-English warnings about setup scripts and permissions. No sign-in required.
+> Paste a public GitHub link or check a ZIP on your device. Get plain-English warnings about setup scripts and permissions. No sign-in required. It’s a first-pass check, not a guarantee that a project is safe.
 >
 > [Download the offline version](https://github.com/cpfiii/before-you-install/archive/refs/tags/v1.1.0.zip) · [See the code](https://github.com/cpfiii/before-you-install)
 
@@ -44,6 +44,9 @@ Five books on finding work, closing it, running the job and learning from the on
 
 **[Holler Graffix](https://hollergraffix.com/)**  
 If you’ve ever had a connecting rod come out the side of a block, you’ve already got a story for [BUSTED!](https://hollergraffix.com/busted/)
+
+**[Hey Monty](https://goheymonty.com/)**  
+Local pickup, delivery and installation in the Point Pleasant area.
 
 **[Legends Beyond the Holler](https://legendsbeyondtheholler.com/)**  
 A little local folklore from Mothman’s hometown. Take a look through the artwork.
